@@ -1,0 +1,6 @@
+{
+    "case": "c",
+    "label_shuffle_seed": 7,
+    "validate_noise_sd": 2.0,
+    "screen_noise_sd": 8.0
+}

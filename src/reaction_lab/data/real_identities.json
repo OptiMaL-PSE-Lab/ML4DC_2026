@@ -1,0 +1,218 @@
+{
+  "ligands": [
+    {
+      "label": "ligand_1",
+      "name": "XPhos",
+      "smiles": "CC(C)C1=CC(C(C)C)=CC(C(C)C)=C1C2=C(P(C3CCCCC3)C4CCCCC4)C=CC=C2"
+    },
+    {
+      "label": "ligand_2",
+      "name": "tBuXPhos",
+      "smiles": "CC(C)C(C=C(C(C)C)C=C1C(C)C)=C1C2=CC=CC=C2P(C(C)(C)C)C(C)(C)C"
+    },
+    {
+      "label": "ligand_3",
+      "name": "tBuBrettPhos",
+      "smiles": "CC(C)C1=CC(C(C)C)=CC(C(C)C)=C1C2=C(P(C(C)(C)C)C(C)(C)C)C(OC)=CC=C2OC"
+    },
+    {
+      "label": "ligand_4",
+      "name": "AdBrettPhos",
+      "smiles": "CC(C1=C(C2=C(OC)C=CC(OC)=C2P(C34CC5CC(C4)CC(C5)C3)C67CC8CC(C7)CC(C8)C6)C(C(C)C)=CC(C(C)C)=C1)C"
+    }
+  ],
+  "bases": [
+    {
+      "label": "base_1",
+      "name": "P2Et",
+      "smiles": "CN(C)P(N(C)C)(N(C)C)=NP(N(C)C)(N(C)C)=NCC"
+    },
+    {
+      "label": "base_2",
+      "name": "BTMG",
+      "smiles": "CN(C)/C(N(C)C)=N\\C(C)(C)C"
+    },
+    {
+      "label": "base_3",
+      "name": "MTBD",
+      "smiles": "CN1CCCN2CCCN=C12"
+    }
+  ],
+  "additives": [
+    {
+      "label": "additive_1",
+      "smiles": "o1nccc1c2ccccc2"
+    },
+    {
+      "label": "additive_2",
+      "smiles": "CCOC(=O)c1onc(C)c1"
+    },
+    {
+      "label": "additive_3",
+      "smiles": "CCOC(=O)c1cc(C)on1"
+    },
+    {
+      "label": "additive_4",
+      "smiles": "o1cc(cn1)c2ccccc2"
+    },
+    {
+      "label": "additive_5",
+      "smiles": "o1ccc(n1)c2ccccc2"
+    },
+    {
+      "label": "additive_6",
+      "smiles": "Cc1ccon1"
+    },
+    {
+      "label": "additive_7",
+      "smiles": "Cc1oncc1"
+    },
+    {
+      "label": "additive_8",
+      "smiles": "o1cc2ccccc2n1"
+    },
+    {
+      "label": "additive_9",
+      "smiles": "Cc1onc(C)c1"
+    },
+    {
+      "label": "additive_10",
+      "smiles": "COC(=O)c1oncc1"
+    },
+    {
+      "label": "additive_11",
+      "smiles": "CCOC(=O)c1ccon1"
+    },
+    {
+      "label": "additive_12",
+      "smiles": "CCOC(=O)c1cnoc1C"
+    },
+    {
+      "label": "additive_13",
+      "smiles": "CCOC(=O)c1conc1"
+    },
+    {
+      "label": "additive_14",
+      "smiles": "o1ncc2ccccc12"
+    },
+    {
+      "label": "additive_15",
+      "smiles": "CCOC(=O)c1onc(OC)c1"
+    },
+    {
+      "label": "additive_16",
+      "smiles": "Cc1cc(on1)c2ccccc2"
+    },
+    {
+      "label": "additive_17",
+      "smiles": "C(N(Cc1ccccc1)c2ccon2)c3ccccc3"
+    },
+    {
+      "label": "additive_18",
+      "smiles": "COC(=O)c1cc(on1)c2occc2"
+    },
+    {
+      "label": "additive_19",
+      "smiles": "Fc1cccc(F)c1c2oncc2"
+    },
+    {
+      "label": "additive_20",
+      "smiles": "C(N(Cc1ccccc1)c2oncc2)c3ccccc3"
+    },
+    {
+      "label": "additive_21",
+      "smiles": "Cc1onc(c1)n2cccc2"
+    },
+    {
+      "label": "additive_22",
+      "smiles": "COC(=O)c1cc(on1)c2sccc2"
+    }
+  ],
+  "cases": {
+    "a": {
+      "r_group": "CF3",
+      "arene": "4-(trifluoromethyl)phenyl",
+      "halides": [
+        {
+          "label": "halide_1",
+          "name": "1-chloro-4-(trifluoromethyl)benzene",
+          "smiles": "FC(F)(F)c1ccc(Cl)cc1"
+        },
+        {
+          "label": "halide_2",
+          "name": "1-bromo-4-(trifluoromethyl)benzene",
+          "smiles": "FC(F)(F)c1ccc(Br)cc1"
+        },
+        {
+          "label": "halide_3",
+          "name": "1-iodo-4-(trifluoromethyl)benzene",
+          "smiles": "FC(F)(F)c1ccc(I)cc1"
+        }
+      ]
+    },
+    "b": {
+      "r_group": "OMe",
+      "arene": "4-methoxyphenyl",
+      "halides": [
+        {
+          "label": "halide_1",
+          "name": "4-chloroanisole",
+          "smiles": "COc1ccc(Cl)cc1"
+        },
+        {
+          "label": "halide_2",
+          "name": "4-bromoanisole",
+          "smiles": "COc1ccc(Br)cc1"
+        },
+        {
+          "label": "halide_3",
+          "name": "4-iodoanisole",
+          "smiles": "COc1ccc(I)cc1"
+        }
+      ]
+    },
+    "c": {
+      "r_group": "Et",
+      "arene": "4-ethylphenyl",
+      "halides": [
+        {
+          "label": "halide_1",
+          "name": "1-chloro-4-ethylbenzene",
+          "smiles": "CCc1ccc(Cl)cc1"
+        },
+        {
+          "label": "halide_2",
+          "name": "1-bromo-4-ethylbenzene",
+          "smiles": "CCc1ccc(Br)cc1"
+        },
+        {
+          "label": "halide_3",
+          "name": "1-iodo-4-ethylbenzene",
+          "smiles": "CCc1ccc(I)cc1"
+        }
+      ]
+    },
+    "d": {
+      "r_group": "H (pyridine)",
+      "arene": "pyridin-2-yl",
+      "halides": [
+        {
+          "label": "halide_1",
+          "name": "2-chloropyridine",
+          "smiles": "Clc1ccccn1"
+        },
+        {
+          "label": "halide_2",
+          "name": "2-bromopyridine",
+          "smiles": "Brc1ccccn1"
+        },
+        {
+          "label": "halide_3",
+          "name": "2-iodopyridine",
+          "smiles": "Ic1ccccn1"
+        }
+      ]
+    }
+  },
+  "source": "Ahneman, Estrada, Lin, Dreher & Doyle, Science 360, 186-190 (2018); doi:10.1126/science.aar5169. Curated/cleaned (SMILES, fully-crossed 4x3x22x3 grids per case) by the Olympus benchmark suite (github.com/the-matter-lab/olympus, src/olympus/datasets/dataset_buchwald_{a,b,c,d})."
+}

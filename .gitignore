@@ -1,0 +1,4 @@
+s.venv/**
+student/results/**
+**/__pycache__/**
+**.DS_Store
